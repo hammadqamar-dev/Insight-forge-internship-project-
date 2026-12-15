@@ -1,0 +1,6 @@
+@echo off
+echo Installing required packages...
+pip install -r requirements.txt
+echo Starting Global Pay Wallet Server...
+uvicorn main:app --reload
+pause
